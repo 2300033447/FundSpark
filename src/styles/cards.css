@@ -1,0 +1,13 @@
+.campaigns h2{margin-bottom:14px;color:var(--nav)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.campaign-card{display:flex;border-radius:12px;overflow:hidden;background:var(--card);box-shadow:0 12px 30px rgba(12,18,26,0.06)}
+.campaign-card .thumb{width:200px;background:linear-gradient(90deg,#ddeffd,#eaf7ff);display:flex;align-items:center;justify-content:center;position:relative}
+.campaign-card .thumb:before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background-image:url('/src/assets/thumb-illustration.svg');background-repeat:no-repeat;background-position:center;background-size:cover;opacity:1;border-radius:12px}
+.content{padding:18px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.content h3{margin-bottom:6px;color:var(--nav)}
+.desc{color:var(--muted);margin:8px 0}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.progress{position:relative;height:12px;background:#f1f3f5;border-radius:999px;overflow:hidden;margin-top:10px}
+.progress-bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent-3));width:30%;transition:width .4s ease}
+.progress-text{position:absolute;right:10px;top:-22px;font-size:0.85rem;color:var(--muted)}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.campaign-card{flex-direction:column}.campaign-card .thumb{width:100%;height:180px}}
